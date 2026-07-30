@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Wine Cellar — Byler Cove</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f1e7;--paper:#fdfbf4;--ink:#2e2b25;--soft:#6d6759;--blue-d:#41525e;--brass:#a3874f;--line:#e5dcc8;--plaster:#f3ecdd;--dark:#231f1a;--dark2:#2c2620;--darkline:#3d362d;--darktxt:#d8cfc0;--darksoft:#a3988a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);color:var(--ink);font:17px/1.65 'Source Sans 3',-apple-system,sans-serif}
+img{max-width:100%;height:auto}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
+a{color:var(--blue-d)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.site{background:var(--paper);border-bottom:3px double var(--line);position:sticky;top:0;z-index:9}
+.nav{display:flex;align-items:baseline;gap:26px;padding:16px 0;flex-wrap:wrap}
+.nav .brand{font-family:'Cormorant Garamond',serif;font-size:24px;letter-spacing:.1em;color:var(--ink);text-decoration:none}
+.nav .brand:before{content:"◆";color:var(--brass);font-size:11px;vertical-align:2px;margin-right:10px}
+.nav a.item{color:var(--soft);text-decoration:none;font-size:15px;letter-spacing:.08em;text-transform:uppercase}
+.nav a.item:hover{color:var(--blue-d)}
+.hero{position:relative;overflow:hidden;background:var(--dark)}
+.hero img{width:100%;height:74vh;min-height:420px;object-fit:cover;display:block;opacity:.94}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.15) 30%,rgba(20,16,12,.72))}
+.hero .txt{position:absolute;left:0;right:0;bottom:44px;color:#fff}
+.hero .eyebrow{color:#cfa95e}
+.hero h1{font-size:clamp(38px,7vw,72px);font-weight:600;letter-spacing:.02em}
+.hero p{font-size:19px;opacity:.92;max-width:60ch}
+.eyebrow{font-size:13px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);margin-bottom:10px}
+section{padding:56px 0}
+section.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section.dark{background:var(--dark);color:var(--darktxt)}
+section.dark h2,section.dark h3{color:#efe6d4}
+section.dark p.lede,section.dark figcaption{color:var(--darksoft)}
+section.dark figure img{border-color:var(--darkline)}
+h2{font-size:36px;margin-bottom:14px}
+h2:after{content:"";display:block;width:64px;height:2px;background:linear-gradient(90deg,var(--brass),rgba(163,135,79,0));margin-top:10px}
+h3{font-size:24px;margin:26px 0 8px}
+p.lede{font-size:19px;color:var(--soft);max-width:72ch}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+figure{margin:0}
+figure img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;cursor:zoom-in}
+figcaption{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:16.5px;color:var(--soft);padding:9px 4px 0}
+.plan-sheet{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px}
+.chip{display:inline-block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:99px;margin:0 6px 8px 0}
+.chip.d0{background:#ece8e0;color:#6d6759}
+.chip.d1{background:#f3ead6;color:#8a6d2f}
+.dkey{background:var(--plaster);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:8px;padding:14px 18px;margin:18px 0;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.dkey-lead{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:16.5px;width:100%;margin-bottom:2px}
+.dkey .di{font-size:14px;color:var(--soft);display:inline-flex;align-items:center;gap:7px}
+.dkey .chip{margin:0}
+.sel-card{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:8px;padding:18px 20px}
+.sel-card h3{font-size:21px;margin:0 0 4px}
+.sel-card .pick{font-size:16.5px;font-weight:600;color:var(--blue-d);margin-bottom:6px}
+.sel-card p{font-size:15px;color:var(--soft)}
+.note{background:var(--plaster);border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:8px;padding:14px 18px;font-size:15px;color:var(--soft)}
+.roomhead{margin-top:44px}
+.roomhead:first-of-type{margin-top:0}
+.roomhead h3{margin:0 0 4px;font-size:26px}
+.roomhead p{font-size:15.5px;color:var(--soft);max-width:75ch;margin-bottom:14px}
+footer{padding:44px 0 64px;color:var(--soft);font-size:15.5px;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic}
+footer .wrap:before{content:"◆";display:block;color:var(--brass);font-size:10px;margin-bottom:14px}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(20,16,12,.93);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:24px}
+#lb.on{display:flex}
+#lb img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radius:6px}
+@media(max-width:640px){.hero img{height:52vh}}
+@media(max-width:520px){header.site{position:static}.nav{gap:10px 14px;padding:12px 0}.nav .brand{font-size:20px;width:100%}.nav a.item{font-size:12.5px;letter-spacing:.05em}}
+</style></head><body>
+
+<header class="site"><div class="wrap"><nav class="nav">
+<a class="brand" href="#top">BYLER&nbsp;COVE</a>
+<a class="item" href="#cellar">The Cellar</a>
+<a class="item" href="#plan">On the Plan</a>
+<a class="item" href="#leaning">Where We're Leaning</a>
+<a class="item" href="#inspo">Inspiration</a>
+<a class="item" href="#house">The Whole House</a>
+<a class="item" href="#arch">Architect's Renders</a>
+</nav></div></header>
+
+<div class="hero" id="top"><img src="assets/cellar-hero.jpg" alt="The wine cellar — brick barrel vault, navy walls, candlelit tasting nook">
+<div class="veil"></div>
+<div class="txt"><div class="wrap">
+<div class="eyebrow">Byler Cove · Lower Level</div>
+<h1>The Wine Cellar</h1>
+<p>A real cellar cut into the basement. The one room in the house we lean dark on purpose — a cave you go down into and want to linger in.</p>
+</div></div></div>
+
+<section id="cellar"><div class="wrap">
+<h2>The idea</h2>
+<p class="lede">The whole house runs light, warm, and natural — European country, fresh not antique. The cellar is the deliberate exception, one of three targeted-bold moments (entry, kitchen, cellar). Down here the palette flips: a curved thin-brick barrel vault overhead, deep navy walls, an old stone floor underfoot, wood racking down the walls, and a small candlelit tasting corner at the end where you pour, sit, and stay a while.</p>
+<div class="grid g2" style="margin-top:26px">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/cellar-hero.jpg" alt="Cellar concept render"><figcaption>The concept: Hale Navy walls, cove-lit brick vault, candlelit tasting nook. AI concept art rendered on the architect's actual model — mood and materials, not a construction drawing.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/cellar-anchor-model.png" alt="Architect model walkthrough anchor of the cellar hallway"><figcaption>Where it started: the same camera in the architect's raw walkthrough model. The brick barrel-vault approach hall is real geometry from the plans — the render above paints our picks onto it.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="alt" id="plan"><div class="wrap">
+<h2>Where it sits</h2>
+<p class="lede">Lower level, room A100 — part of the roughly 650 to 750 square foot basement suite (cellar, bath, and flex room with the gym and infrared sauna) that walks out to grade on the water side.</p>
+<div class="grid g2" style="margin-top:22px">
+<div class="plan-sheet"><figure><img loading="lazy" onclick="lb(this)" src="assets/plan-cellar.png" alt="Wine cellar plan crop, room A100"><figcaption>The cellar on the A100 sheet.</figcaption></figure></div>
+<div class="note" style="align-self:start">
+<strong style="color:var(--ink)">Why a real cellar works here.</strong> The room sits against grade on a level that stays naturally cool, with its own sealed door and a through-wall cooling unit to hold climate. The approach hallway is where the brickwork earns its keep — it is the piece we watch hardest on cost.
+</div>
+</div>
+</div></section>
+
+<section id="leaning"><div class="wrap">
+<h2>Where we're leaning</h2>
+<div class="dkey"><span class="dkey-lead">How firm each choice is</span><span class="di"><span class="chip d0">D0 Open</span> still deciding</span><span class="di"><span class="chip d1">D1 Leaning</span> our current direction</span></div>
+<div class="grid g2" style="margin-top:12px">
+<div class="sel-card"><span class="chip d1">D1 Leaning</span><h3>The cave feel</h3><div class="pick">Moody dark walls and an arched thin-brick ceiling in the approach hall</div><p>The one room we lean dark on purpose. The passage in gets a curved thin-brick ceiling, real arched brickwork. Wall color still open, Hale Navy the candidate.</p></div>
+<div class="sel-card"><span class="chip d1">D1 Leaning</span><h3>The racking</h3><div class="pick">Wood kit racking with a cooling unit through the wall</div><p>Leaning a good modular wood kit over full custom millwork, paired with a through-wall cooling unit. Custom racking stays parked in case the room earns spending up later.</p></div>
+<div class="sel-card"><span class="chip d1">D1 Leaning</span><h3>The door</h3><div class="pick">Solid door, or one with a small glass panel, insulated and rated</div><p>The door must seal for the cooling unit to hold the room's climate. A full-glass door is parked — it fights the cave feel.</p></div>
+<div class="sel-card"><span class="chip d1">D1 Leaning</span><h3>The floor</h3><div class="pick">Quality LVT, moisture-proof</div><p>The honest call for a level that sits against grade and stays damp: finished-looking without the water worry of real wood, and the same floor across the basement.</p></div>
+<div class="sel-card"><span class="chip d0">D0 Open</span><h3>The tasting corner</h3><div class="pick">Reclaimed tasting table, leather-and-oak stools, an antique credenza</div><p>Somewhere to pour, sit, and set out glassware. Priced as bargain-antique finds — the pieces move with whatever we find. Mom buys direct.</p></div>
+<div class="sel-card"><span class="chip d0">D0 Open</span><h3>A bar?</h3><div class="pick">The tasting area may be enough</div><p>The cellar carries the tasting function; whether the house wants a separate bar anywhere else is still an open question.</p></div>
+</div>
+</div></section>
+
+<section class="dark" id="inspo"><div class="wrap">
+<h2>Inspiration</h2>
+<p class="lede">The reference cluster the cellar direction came from — cave-like, brick-vaulted, candlelit. Mood, not spec: these point at a feeling, not a shopping list.</p>
+<div class="grid g2" style="margin-top:26px">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/inspo-cellar-1.jpg" alt="Cellar inspiration"><figcaption>The vaulted-cave register — stone, brick, low warm light.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/inspo-cellar-5.jpg" alt="Cellar inspiration"><figcaption>The tasting-room register — somewhere you sit down and stay.</figcaption></figure>
+</div>
+</div></section>
+
+<section id="house"><div class="wrap">
+<h2>The whole house</h2>
+<p class="lede">The cellar in context: the full set of AI concept renderings, each built on the architect's actual model with our current selections painted in. Concept art, not construction drawings — and nothing in it is a decision.</p>
+
+<div class="roomhead" style="margin-top:34px"><h3>The exterior</h3><p>French-country massing on the cove. Straight-on front, the dormered close-up, the dusk entry, and the rear waterfront face.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-exterior-front-3.jpg" alt="Front exterior"><figcaption>The front, straight on.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-exterior-front-5dormer-wide.jpg" alt="Front exterior, five-dormer wide"><figcaption>The five-dormer roofline, wide.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-exterior-front-5dormer-close.jpg" alt="Front exterior close"><figcaption>Closer in on the entry bay.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-exterior-entry-1.jpg" alt="Dusk entry"><figcaption>The entry at dusk.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-exterior-rear-1.jpg" alt="Rear waterfront"><figcaption>The rear, facing the water.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-grounds-rear-day-1.jpg" alt="Rear grounds, day"><figcaption>The rear grounds by day.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-grounds-rear-night-1.jpg" alt="Rear grounds, night"><figcaption>And after dark.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-terrace-loggia-day-1.jpg" alt="Terrace loggia, day"><figcaption>The terrace loggia.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-terrace-loggia-night-1.jpg" alt="Terrace loggia, night"><figcaption>The loggia at night.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-terrace-loggia-arcade-1.jpg" alt="Terrace loggia arcade"><figcaption>The arcade study.</figcaption></figure>
+</div>
+
+<div class="roomhead"><h3>The foyer</h3><p>Two-story entry — energy, bold art, flowers. Oak stair, arched opening, pale honed French limestone underfoot.</p></div>
+<div class="grid g2"><figure><img loading="lazy" onclick="lb(this)" src="assets/ai-foyer-2.jpg" alt="Foyer"><figcaption>The arched opening from the entry.</figcaption></figure></div>
+
+<div class="roomhead"><h3>The living room</h3><p>The high-ceilinged, water-facing great room at the center of the house — herringbone floor, limestone fireplace, arched doors to the water.</p></div>
+<div class="grid g2"><figure><img loading="lazy" onclick="lb(this)" src="assets/ai-living-1.jpg" alt="Living room"><figcaption>Herringbone and the limestone fireplace.</figcaption></figure></div>
+
+<div class="roomhead"><h3>The kitchen</h3><p>One of the bold moments — pops of color and appliances worth looking at.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-kitchen-5.jpg" alt="Kitchen"><figcaption>The working view.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-kitchen-6-glass-to-ceiling.jpg" alt="Kitchen, glass to ceiling"><figcaption>Glass to the ceiling.</figcaption></figure>
+</div>
+
+<div class="roomhead"><h3>The dining room</h3><p>The blue-paneled jewel box, flexing with the solarium.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-dining-3.jpg" alt="Dining room"><figcaption>The paneled room.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-dining-6.jpg" alt="Dining room, grid casements"><figcaption>Clear cove view through divided-lite casements.</figcaption></figure>
+</div>
+
+<div class="roomhead"><h3>The solarium</h3><p>The glass garden room — nature is the focus, with the real Virginia cove out the glass.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-solarium-2.jpg" alt="Solarium"><figcaption>The vaulted room.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-solarium-3.jpg" alt="Solarium, clear glass"><figcaption>Cool morning light, water and marsh beyond.</figcaption></figure>
+</div>
+
+<div class="roomhead"><h3>The library</h3><p>The writer's escape on the opposite wing — classic built-ins, a classic desk, lots of natural oak.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-library-2.jpg" alt="Library"><figcaption>Oak built-ins and grid windows.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-library-3.jpg" alt="Library"><figcaption>The desk wall.</figcaption></figure>
+</div>
+
+<div class="roomhead"><h3>The primary suite</h3><p>On the main floor, so its comfort carries extra weight for Mom — Ballet White, a sitting room, French doors, and the tub wet-room beyond.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-primary-3.jpg" alt="Primary bedroom"><figcaption>The bedroom and sitting area.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-primary-4.jpg" alt="Primary bedroom, Ballet White"><figcaption>Ballet White, French doors restored.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-primary-bath-1.jpg" alt="Primary bath"><figcaption>The tub wet-room.</figcaption></figure>
+</div>
+
+<div class="roomhead"><h3>The upstairs bedrooms</h3><p>Each guest suite with its own character — and its own bath.</p></div>
+<div class="grid g2">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-andrew-1.jpg" alt="Andrew and Trisha's bedroom"><figcaption>Andrew &amp; Trisha's room — brick chimney, blue built-ins.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/ai-daniel-1.jpg" alt="Daniel's bedroom"><figcaption>Daniel's room — oak, blue, under the mansard.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="alt" id="arch"><div class="wrap">
+<h2>The architect's renders</h2>
+<p class="lede">Altruistic Design's own r26v4 renderings of the current plan set — the geometry everything above is painted on.</p>
+<div class="grid g2" style="margin-top:22px">
+<figure><img loading="lazy" onclick="lb(this)" src="assets/arch-render-1.jpg" alt="Architect render — front approach"><figcaption>The front approach.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/arch-render-2.jpg" alt="Architect render — front court"><figcaption>The front court.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/arch-render-3.jpg" alt="Architect render — entry"><figcaption>The entry.</figcaption></figure>
+<figure><img loading="lazy" onclick="lb(this)" src="assets/arch-render-4.jpg" alt="Architect render — rear waterfront"><figcaption>The rear waterfront.</figcaption></figure>
+</div>
+</div></section>
+
+<footer><div class="wrap">Byler Cove, 1604 Barnards Cove Rd, Virginia Beach. Private link, not public.<br>
+These plans are a draft, not for construction. Everything here is where we're leaning right now.</div></footer>
+
+<div id="lb" onclick="this.classList.remove('on')"><img id="lbi" alt=""></div>
+<script>
+function lb(el){var b=document.getElementById('lb');document.getElementById('lbi').src=el.src;b.classList.add('on')}
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('lb').classList.remove('on')})
+</script>
+</body></html>
